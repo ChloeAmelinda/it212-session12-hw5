@@ -1,0 +1,12 @@
+Đóng vai một Lead Backend Developer, hãy review và refactor mã nguồn (được cung cấp bên dưới) của API "Đăng ký mở tài khoản cơ bản". 
+
+Yêu cầu thực hiện:
+1. Phân tích Code: Chỉ ra các Code Smell, Technical Debt hoặc điểm vi phạm nguyên tắc SOLID trong mã nguồn cũ (ví dụ: Service ôm đồm logic validation, xử lý ngoại lệ rải rác, thiếu logging).
+2. Thực hiện Refactor theo các tiêu chí sau:
+   - Tách lớp Validation: Tạo class/component riêng để kiểm tra tính hợp lệ của nghiệp vụ, đưa ra khỏi Service chính.
+   - Global Exception Handler: Tạo class @RestControllerAdvice để gom toàn bộ các lỗi (Validation, Business Logic) về một cấu trúc ErrorResponse duy nhất chuẩn JSON.
+   - Thêm Logging: Bổ sung SLF4J log tại các điểm quan trọng (nhận request, lỗi xảy ra, thành công).
+3. Lập Bảng Báo Cáo (Improvement Summary): Liệt kê "Mã nguồn trước Refactor vs Sau Refactor đã cải thiện được điều gì?".
+
+Dưới đây là mã nguồn cũ:
+[CUNG CẤP SOURCE CODE CŨ CỦA ACCOUNT SERVICE]
